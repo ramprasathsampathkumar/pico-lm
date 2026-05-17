@@ -1,0 +1,10 @@
+[project]
+name = "pico-lm"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyterlab>=4.5.7",
+    "matplotlib>=3.10.9",
+    "torch>=2.12.0",
+]
