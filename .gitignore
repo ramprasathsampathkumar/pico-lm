@@ -4,3 +4,4 @@
 input.txt
 __pycache__/
 .ipynb_checkpoints/
+*.safetensors
